@@ -81,6 +81,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "author", content: "Lumena" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { title: "WxmanGavin" },
+      { property: "og:title", content: "WxmanGavin" },
+      { name: "twitter:title", content: "WxmanGavin" },
+      { name: "description", content: "Builds websites from your provided code." },
+      { property: "og:description", content: "Builds websites from your provided code." },
+      { name: "twitter:description", content: "Builds websites from your provided code." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/17fcc0bda951f5b643165ece0eee0a4e/id-preview-de57859c--23b508ce-1f8b-4b73-a4f8-9bbc2438b481.lovable.app-1786385858268.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/17fcc0bda951f5b643165ece0eee0a4e/id-preview-de57859c--23b508ce-1f8b-4b73-a4f8-9bbc2438b481.lovable.app-1786385858268.png" },
     ],
     links: [
       {
