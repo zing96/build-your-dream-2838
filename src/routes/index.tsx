@@ -1,24 +1,50 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+import { Header } from "@/components/home/Header";
+import { Hero } from "@/components/home/Hero";
+import { Credibility } from "@/components/home/Credibility";
+import { Services } from "@/components/home/Services";
+import { Process } from "@/components/home/Process";
+import { About } from "@/components/home/About";
+import { Insights } from "@/components/home/Insights";
+import { AssessmentForm } from "@/components/home/AssessmentForm";
+import { Future } from "@/components/home/Future";
+import { Consultation } from "@/components/home/Consultation";
+import { Footer } from "@/components/home/Footer";
+
+const title = "Lumena — Practical AI Strategy for Growing Businesses";
+const description =
+  "Practical AI strategy and implementation for small and mid-sized businesses. Clear priorities, measurable outcomes, executive guidance without the hype.";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title },
+      { name: "description", content: description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="relative min-h-screen overflow-x-hidden bg-background text-foreground">
+      <div className="grain" aria-hidden="true" />
+      <Header />
+      <main>
+        <Hero />
+        <Credibility />
+        <Services />
+        <Process />
+        <About />
+        <Insights />
+        <AssessmentForm />
+        <Future />
+        <Consultation />
+      </main>
+      <Footer />
     </div>
   );
 }
