@@ -81,7 +81,9 @@ export const logLeadEvent = createServerFn({ method: "POST" })
     };
   })
   .handler(async ({ data }) => {
-    const { error } = await serverClient().from("lead_events").insert(data);
+    const { error } = await serverClient()
+      .from("lead_events")
+      .insert({ ...data, properties: data.properties as never });
     if (error) {
       console.error("Lead event insert failed:", error.message);
       throw new Error("Could not log the event.");
