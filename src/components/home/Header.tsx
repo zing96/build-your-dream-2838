@@ -183,7 +183,7 @@ export function Header() {
             className="border-b border-border bg-background/95 backdrop-blur-xl lg:hidden"
             initial={reduceMotion ? false : { opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
-            exit={reduceMotion ? undefined : { opacity: 0, height: 0 }}
+            exit={reduceMotion ? { opacity: 1 } : { opacity: 0, height: 0 }}
             transition={{ duration: 0.24, ease: "easeOut" }}
           >
             <nav id="mobile-navigation" className="section-pad flex flex-col gap-1 py-4" aria-label="Mobile">

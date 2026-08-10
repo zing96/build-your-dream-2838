@@ -39,7 +39,7 @@ function AssessmentField({
   value: string;
   onChange: FieldChange;
   onBlur: () => void;
-  error?: string;
+  error?: string | undefined;
   disabled: boolean;
 }) {
   const errorId = `${id}-error`;
