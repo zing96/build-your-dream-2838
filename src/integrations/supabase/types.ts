@@ -14,7 +14,78 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      lead_events: {
+        Row: {
+          contact_email: string | null
+          created_at: string
+          event_name: string
+          id: string
+          properties: Json
+          source: string | null
+        }
+        Insert: {
+          contact_email?: string | null
+          created_at?: string
+          event_name: string
+          id?: string
+          properties?: Json
+          source?: string | null
+        }
+        Update: {
+          contact_email?: string | null
+          created_at?: string
+          event_name?: string
+          id?: string
+          properties?: Json
+          source?: string | null
+        }
+        Relationships: []
+      }
+      leads: {
+        Row: {
+          company: string | null
+          company_size: string | null
+          created_at: string
+          email: string
+          first_name: string | null
+          id: string
+          last_name: string | null
+          notes: string | null
+          phone: string | null
+          role: string | null
+          source: string | null
+          tags: string[]
+        }
+        Insert: {
+          company?: string | null
+          company_size?: string | null
+          created_at?: string
+          email: string
+          first_name?: string | null
+          id?: string
+          last_name?: string | null
+          notes?: string | null
+          phone?: string | null
+          role?: string | null
+          source?: string | null
+          tags?: string[]
+        }
+        Update: {
+          company?: string | null
+          company_size?: string | null
+          created_at?: string
+          email?: string
+          first_name?: string | null
+          id?: string
+          last_name?: string | null
+          notes?: string | null
+          phone?: string | null
+          role?: string | null
+          source?: string | null
+          tags?: string[]
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
