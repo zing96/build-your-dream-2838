@@ -11,6 +11,9 @@ export type ContactPayload = {
   phone?: string | undefined;
   tags?: string[] | undefined;
   contact_stage?: string | undefined;
+  company?: string | undefined;
+  role?: string | undefined;
+  company_size?: string | undefined;
   source?: string | undefined;
   append_notes?: string | undefined;
 };
@@ -30,6 +33,9 @@ export async function contacts(payload: ContactPayload) {
       first_name: payload.first_name,
       last_name: payload.last_name,
       phone: payload.phone,
+      company: payload.company,
+      role: payload.role,
+      company_size: payload.company_size,
       tags: payload.tags,
       source: payload.source,
       notes: payload.append_notes,

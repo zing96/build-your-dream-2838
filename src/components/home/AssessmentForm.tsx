@@ -106,6 +106,7 @@ export function AssessmentForm() {
         email,
         first_name: firstName,
         last_name: lastName,
+        company: fields.company.trim(),
         tags: ["ai-readiness-assessment"],
         contact_stage: "lead",
         source: "homepage_ai_readiness_assessment",
