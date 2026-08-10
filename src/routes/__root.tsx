@@ -103,6 +103,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   errorComponent: ErrorComponent,
 });
 
+const themeScript = `(() => { try { const s = localStorage.getItem("lumena-theme"); const d = window.matchMedia?.("(prefers-color-scheme: dark)").matches; const t = s === "light" || s === "dark" ? s : d ? "dark" : "light"; document.documentElement.classList.toggle("dark", t === "dark"); document.documentElement.style.colorScheme = t; } catch {} })();`;
+
 function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
@@ -110,12 +112,14 @@ function RootShell({ children }: { children: ReactNode }) {
         <HeadContent />
       </head>
       <body>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {children}
         <Scripts />
       </body>
     </html>
   );
 }
+
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
