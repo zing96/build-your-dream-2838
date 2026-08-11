@@ -1,6 +1,8 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, Check } from "lucide-react";
 
+import { useHydrated } from "@/hooks/use-hydrated";
+
 const PATH = [
   { label: "Understand the business", value: "Context" },
   { label: "Find the right opportunity", value: "Focus" },
@@ -9,14 +11,16 @@ const PATH = [
 
 export function Hero() {
   const reduceMotion = useReducedMotion();
+  const hydrated = useHydrated();
   const fade = (delay = 0) =>
-    reduceMotion
+    reduceMotion || !hydrated
       ? {}
       : {
           initial: { opacity: 0, y: 18 },
           animate: { opacity: 1, y: 0 },
           transition: { duration: 0.75, ease: [0.22, 1, 0.36, 1], delay },
         };
+
 
   return (
     <section id="top" className="relative scroll-mt-24 overflow-hidden pt-32 sm:pt-40" aria-labelledby="hero-heading">

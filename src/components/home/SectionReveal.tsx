@@ -1,6 +1,8 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { ReactNode } from "react";
 
+import { useHydrated } from "@/hooks/use-hydrated";
+
 interface SectionRevealProps {
   children: ReactNode;
   className?: string;
@@ -13,8 +15,9 @@ export function SectionReveal({
   delay = 0,
 }: SectionRevealProps) {
   const reduceMotion = useReducedMotion();
+  const hydrated = useHydrated();
 
-  if (reduceMotion) {
+  if (reduceMotion || !hydrated) {
     return <div className={className}>{children}</div>;
   }
 
