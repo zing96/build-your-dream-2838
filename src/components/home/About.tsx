@@ -1,5 +1,6 @@
 import { Quote } from "lucide-react";
 import { SectionReveal } from "./SectionReveal";
+import portrait from "@/assets/gavin-portrait.png.asset.json";
 
 const STORY = [
   "As a kid, I was always taking things apart.",
@@ -30,7 +31,17 @@ export function About() {
             <h2 id="about-heading" className="max-w-xl text-balance text-4xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-5xl lg:text-[4rem]">
               Technology Should Never Be the Hero. People Should.
             </h2>
-            <div className="ink-surface ink-rule mt-10 max-w-sm rounded-xl border p-6 shadow-xl sm:p-8">
+            <figure className="mt-10 max-w-sm overflow-hidden rounded-xl border border-border shadow-xl">
+              <img
+                src={portrait.url}
+                alt="Portrait of Gavin Zingsheim, AI strategy advisor"
+                width={800}
+                height={800}
+                loading="lazy"
+                className="aspect-square w-full object-cover"
+              />
+            </figure>
+            <div className="ink-surface ink-rule mt-6 max-w-sm rounded-xl border p-6 shadow-xl sm:p-8">
               <Quote className="h-6 w-6 ink-muted" aria-hidden="true" />
               <p className="mt-7 text-xl font-medium leading-snug tracking-[-0.025em]">
                 The best technology gives people back the time and attention to do their best work.
