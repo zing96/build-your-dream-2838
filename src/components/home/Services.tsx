@@ -31,11 +31,9 @@ const SERVICES = [
 const INDUSTRIES = [
   "Hospitality",
   "Professional Services",
-  "Manufacturing",
   "Technology",
   "Healthcare",
   "Financial Services",
-  "Construction",
   "Private Equity Portfolio Companies",
 ] as const;
 
