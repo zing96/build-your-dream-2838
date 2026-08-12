@@ -5,6 +5,7 @@ import { Hero } from "@/components/home/Hero";
 import { Credibility } from "@/components/home/Credibility";
 import { Services } from "@/components/home/Services";
 import { Process } from "@/components/home/Process";
+import { Fit } from "@/components/home/Fit";
 import { About } from "@/components/home/About";
 import { Insights } from "@/components/home/Insights";
 import { AssessmentForm } from "@/components/home/AssessmentForm";
@@ -12,9 +13,9 @@ import { Future } from "@/components/home/Future";
 import { Consultation } from "@/components/home/Consultation";
 import { Footer } from "@/components/home/Footer";
 
-const title = "Lumena — Practical AI Strategy for Growing Businesses";
+const title = "Lumena — AI Implementation Ownership for Mid-Market Leaders";
 const description =
-  "Practical AI strategy and implementation for small and mid-sized businesses. Clear priorities, measurable outcomes, executive guidance without the hype.";
+  "We help companies turn AI from experimentation into measurable operating results. Fractional AI implementation leadership with $0 vendor incentive.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -38,6 +39,7 @@ function Index() {
         <Credibility />
         <Services />
         <Process />
+        <Fit />
         <About />
         <Insights />
         <AssessmentForm />
