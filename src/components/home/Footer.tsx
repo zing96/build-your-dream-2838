@@ -32,7 +32,7 @@ export function Footer() {
               <span className="text-[13px] font-medium uppercase tracking-[0.32em] sm:text-sm">Lumena</span>
             </a>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-muted-foreground">
-              Executive AI advisory for leaders who want practical implementation, measurable outcomes, and a better way to work.
+              We help companies turn AI from experimentation into measurable operating results. AI doesn&apos;t need another strategy. It needs an owner.
             </p>
           </div>
 

@@ -17,7 +17,7 @@ export function Credibility() {
             <div>
               <p className="font-mono text-[10px] uppercase tracking-[0.22em] ink-subtle">Business impact</p>
               <h2 id="impact-heading" className="mt-4 max-w-xl text-3xl font-semibold leading-tight tracking-[-0.04em]">
-                Outcomes give the work its direction.
+                Results measured in the P&amp;L, not model benchmarks.
               </h2>
             </div>
           </div>

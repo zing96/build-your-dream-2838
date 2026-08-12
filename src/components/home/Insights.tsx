@@ -10,7 +10,7 @@ export function Insights() {
             <div className="max-w-2xl">
               <p className="eyebrow mb-5">Featured insight</p>
               <h2 id="insights-heading" className="text-balance text-4xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-5xl">
-                Practical thinking for leaders making AI decisions.
+                Notes from inside AI implementations.
               </h2>
             </div>
             <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">Preview only</span>
@@ -24,12 +24,12 @@ export function Insights() {
                 <span className="font-mono text-[10px] uppercase tracking-[0.18em] ink-subtle">01 / Insight</span>
                 <span className="signal-accent-bg h-2 w-2 rounded-full" aria-hidden="true" />
               </div>
-              <p className="mt-14 max-w-sm text-2xl font-semibold leading-tight tracking-[-0.04em] sm:text-3xl">The CEO&apos;s Guide to AI Implementation</p>
+              <p className="mt-14 max-w-sm text-2xl font-semibold leading-tight tracking-[-0.04em] sm:text-3xl">Who Owns AI in Your Company?</p>
             </div>
             <div className="flex flex-col justify-between p-7 sm:p-10">
               <div>
                 <p className="max-w-xl text-lg leading-relaxed text-foreground/80 sm:text-xl">
-                  A practical framework for identifying high-impact AI opportunities that create measurable business value.
+                  Why AI pilots stall without an accountable owner — and what changes when one person is responsible for production, adoption, and the result.
                 </p>
                 <p className="mt-5 max-w-md text-sm leading-relaxed text-muted-foreground">
                   The full article is being prepared. This preview will become the starting point for a clear conversation about priorities, ownership, and return.

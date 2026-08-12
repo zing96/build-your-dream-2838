@@ -64,7 +64,7 @@ export function About() {
             <div className="mt-10 border-t border-border pt-6">
               <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">The standard</p>
               <p className="mt-3 max-w-lg text-base leading-relaxed text-foreground/80">
-                Every recommendation should make the work clearer for the people who have to live with it.
+                Fractional AI Implementation Executive. I come into organizations where AI is happening, but nobody owns making it work.
               </p>
             </div>
           </SectionReveal>
