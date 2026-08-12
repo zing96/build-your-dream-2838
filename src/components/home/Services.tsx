@@ -1,40 +1,46 @@
-import { Briefcase, Compass, Search, Workflow } from "lucide-react";
+import { Briefcase, Compass, ShieldCheck, Workflow } from "lucide-react";
 import { SectionReveal } from "./SectionReveal";
 
 const SERVICES = [
   {
-    icon: Search,
-    name: "AI Readiness Assessment",
-    copy: "Identify where AI will create the fastest return on investment, with a grounded view of maturity, risk, and next steps.",
-    deliverables: ["Opportunity Assessment", "ROI Analysis", "Risk Assessment", "90-Day Roadmap"],
-  },
-  {
-    icon: Compass,
-    name: "AI Strategy",
-    copy: "Executive advisory for practical implementation, organizational alignment, ownership, and investment decisions.",
-    deliverables: undefined,
+    icon: Briefcase,
+    name: "Fractional Chief AI Officer",
+    copy:
+      "Senior AI leadership without adding another permanent executive. I'm the person responsible for turning AI experimentation into operational execution — accountable for delivery, adoption, and the number it moves.",
+    deliverables: ["Executive ownership", "Named initiative owners", "Production pilots", "Outcome scoreboard"],
   },
   {
     icon: Workflow,
-    name: "Workflow Automation",
-    copy: "Automate repetitive work across operations, finance, customer support, sales, HR, and reporting.",
+    name: "Implementation & Automation",
+    copy:
+      "The work ships. Operations, finance, support, sales, and reporting workflows rebuilt with AI in the path, running in production with the team using them.",
     deliverables: undefined,
   },
   {
-    icon: Briefcase,
-    name: "Fractional Chief AI Officer",
-    copy: "Add executive AI leadership without hiring a full-time executive, from the first priority through adoption.",
+    icon: Compass,
+    name: "Opportunity Sequencing",
+    copy:
+      "Ranked by business return, not novelty. The roadmap speaks the language of the P&L, not model benchmarks — no anonymous benchmark theatre, no maturity-curve slides.",
+    deliverables: undefined,
+  },
+  {
+    icon: ShieldCheck,
+    name: "Independent Vendor Selection",
+    copy:
+      "$0 vendor incentive. No resale margin, no referral fees, no partner quotas shaping the advice. Vendor selection you can defend to the board, on your economics alone.",
     deliverables: undefined,
   },
 ] as const;
 
 const INDUSTRIES = [
-  "Hospitality",
-  "Professional Services",
-  "Technology",
-  "Healthcare",
-  "Financial Services",
-  "Private Equity Portfolio Companies",
+  { name: "Hospitality", note: "Deepest vertical experience" },
+  { name: "Professional Services", note: undefined },
+  { name: "Healthcare", note: undefined },
+  { name: "Financial Services", note: undefined },
+  { name: "Technology & SaaS", note: undefined },
+  { name: "Logistics & Distribution", note: undefined },
+  { name: "Multi-Site Retail", note: undefined },
+  { name: "Private Equity Portfolios", note: undefined },
 ] as const;
 
 export function Services() {
@@ -44,13 +50,13 @@ export function Services() {
         <SectionReveal>
           <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-12">
             <div className="lg:col-span-7">
-              <p className="eyebrow mb-5">Services</p>
+              <p className="eyebrow mb-5">What I own</p>
               <h2 id="services-heading" className="max-w-3xl text-balance text-4xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-5xl lg:text-[4rem]">
-                Practical AI leadership for decisions that matter.
+                Ownership of AI execution, end to end.
               </h2>
             </div>
             <p className="max-w-md text-base leading-relaxed text-muted-foreground lg:col-span-4 lg:col-start-9">
-              The work begins with the business, not the tool. Each engagement connects an opportunity to the people, process, and measurement required to make it useful.
+              Most organizations don&apos;t lack AI ideas or AI vendors. They lack a single accountable owner who takes experiments into production and reports the result in business terms.
             </p>
           </div>
         </SectionReveal>
@@ -71,7 +77,7 @@ export function Services() {
                   <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground sm:text-base">{service.copy}</p>
                   {service.deliverables && (
                     <div className="mt-7 border-t border-border pt-5">
-                      <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">Deliverables</p>
+                      <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">What that looks like</p>
                       <ul className="mt-4 grid gap-2 sm:grid-cols-2">
                         {service.deliverables.map((deliverable) => (
                           <li key={deliverable} className="flex items-center gap-2 text-sm text-foreground/80">
@@ -93,20 +99,25 @@ export function Services() {
             <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
               <div className="lg:col-span-4">
                 <p className="eyebrow mb-4">Industries</p>
-                <h3 className="text-3xl font-semibold leading-tight tracking-[-0.045em] sm:text-4xl">Experience travels across complex businesses.</h3>
+                <h3 className="text-3xl font-semibold leading-tight tracking-[-0.045em] sm:text-4xl">Operationally complex businesses, wherever they run.</h3>
               </div>
               <p className="max-w-md text-sm leading-relaxed text-muted-foreground lg:col-span-4 lg:col-start-8">
-                The operating questions change by industry. The discipline stays the same: understand the work, find the leverage, and measure what improves.
+                The operating questions change by industry. The discipline doesn&apos;t: understand the work, own the execution, and measure what improves. Hospitality is where the experience runs deepest.
               </p>
             </div>
             <ul className="mt-10 grid border-y border-border sm:grid-cols-2 lg:grid-cols-4">
               {INDUSTRIES.map((industry, index) => (
                 <li
-                  key={industry}
-                  className={`flex min-h-20 items-center gap-3 border-b border-border px-0 py-5 text-sm font-medium text-foreground last:border-b-0 sm:border-b-0 sm:px-5 lg:px-6 ${index % 2 === 1 ? "sm:border-l" : ""} ${index > 0 ? "lg:border-l" : ""} ${index === 0 ? "lg:pl-0" : ""}`}
+                  key={industry.name}
+                  className={`flex min-h-20 flex-col justify-center gap-1 border-b border-border px-0 py-5 text-sm font-medium text-foreground sm:px-5 lg:px-6 ${index % 2 === 1 ? "sm:border-l" : ""} ${index % 4 !== 0 ? "lg:border-l" : ""} ${index === 0 ? "lg:pl-0" : ""}`}
                 >
-                  <span className="font-mono text-[10px] tracking-[0.14em] signal-accent">{String(index + 1).padStart(2, "0")}</span>
-                  {industry}
+                  <span className="flex items-center gap-3">
+                    <span className="font-mono text-[10px] tracking-[0.14em] signal-accent">{String(index + 1).padStart(2, "0")}</span>
+                    {industry.name}
+                  </span>
+                  {industry.note && (
+                    <span className="pl-8 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">{industry.note}</span>
+                  )}
                 </li>
               ))}
             </ul>
