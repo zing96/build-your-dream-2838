@@ -13,7 +13,7 @@ import { Future } from "@/components/home/Future";
 import { Consultation } from "@/components/home/Consultation";
 import { Footer } from "@/components/home/Footer";
 
-const title = "Lumena — AI Implementation Ownership for Mid-Market Leaders";
+const title = "Lumena: AI Implementation Ownership for Mid-Market Leaders";
 const description =
   "We help companies turn AI from experimentation into measurable operating results. Fractional AI implementation leadership with $0 vendor incentive.";
 

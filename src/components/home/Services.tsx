@@ -6,7 +6,7 @@ const SERVICES = [
     icon: Briefcase,
     name: "Fractional Chief AI Officer",
     copy:
-      "Senior AI leadership without adding another permanent executive. I'm the person responsible for turning AI experimentation into operational execution — accountable for delivery, adoption, and the number it moves.",
+      "Senior AI leadership without adding another permanent executive. I'm the person responsible for turning AI experimentation into operational execution, accountable for delivery, adoption, and the number it moves.",
     deliverables: ["Executive ownership", "Named initiative owners", "Production pilots", "Outcome scoreboard"],
   },
   {
@@ -20,7 +20,7 @@ const SERVICES = [
     icon: Compass,
     name: "Opportunity Sequencing",
     copy:
-      "Ranked by business return, not novelty. The roadmap speaks the language of the P&L, not model benchmarks — no anonymous benchmark theatre, no maturity-curve slides.",
+      "Ranked by business return, not novelty. The roadmap speaks the language of the P&L, not model benchmarks. No anonymous benchmark theatre, no maturity-curve slides.",
     deliverables: undefined,
   },
   {
