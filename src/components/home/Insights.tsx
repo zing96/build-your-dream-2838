@@ -29,7 +29,7 @@ export function Insights() {
             <div className="flex flex-col justify-between p-7 sm:p-10">
               <div>
                 <p className="max-w-xl text-lg leading-relaxed text-foreground/80 sm:text-xl">
-                  Why AI pilots stall without an accountable owner — and what changes when one person is responsible for production, adoption, and the result.
+                  Why AI pilots stall without an accountable owner, and what changes when one person is responsible for production, adoption, and the result.
                 </p>
                 <p className="mt-5 max-w-md text-sm leading-relaxed text-muted-foreground">
                   The full article is being prepared. This preview will become the starting point for a clear conversation about priorities, ownership, and return.

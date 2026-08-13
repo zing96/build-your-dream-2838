@@ -24,7 +24,7 @@ const PHASES = [
     label: "Shepherd",
     copy:
       "Build, ship, and run it. First pilot in production by Day 45. By Day 90 the proven work scales and multiple outcomes are reporting against the baseline.",
-    points: ["Day 45 — first pilot in production", "Day 90 — scale and multiple outcomes", "Adoption owned, not handed off"],
+    points: ["Day 45: first pilot in production", "Day 90: scale and multiple outcomes", "Adoption owned, not handed off"],
   },
 ] as const;
 
@@ -43,7 +43,7 @@ export function Process() {
               </h2>
             </div>
             <p className="max-w-md text-base leading-relaxed text-muted-foreground lg:col-span-4 lg:col-start-9">
-              The deliverable is working software in production and a number that moved — not a strategy document. The roadmap speaks the language of the P&amp;L, not model benchmarks.
+              The deliverable is working software in production and a number that moved, not a strategy document. The roadmap speaks the language of the P&amp;L, not model benchmarks.
             </p>
           </div>
         </SectionReveal>

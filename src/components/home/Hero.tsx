@@ -43,7 +43,7 @@ export function Hero() {
             </motion.h1>
             <motion.div className="mt-7 max-w-2xl space-y-4 text-base leading-relaxed text-muted-foreground sm:text-lg" {...fade(0.14)}>
               <p>
-                We help companies turn AI from experimentation into measurable operating results. Not another assessment, not another strategy deck — working pilots in production, owned end to end.
+                We help companies turn AI from experimentation into measurable operating results. Not another assessment, not another strategy deck. Working pilots in production, owned end to end.
               </p>
               <p>
                 I come into organizations where AI is already happening, but nobody owns making it work. I take accountability for the sequence, the delivery, and the number on the scoreboard.
