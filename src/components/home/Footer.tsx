@@ -10,7 +10,7 @@ const LINKS = [
   { label: "Contact", href: "#contact" },
 ] as const;
 
-const CONTACT_PLACEHOLDERS = ["LinkedIn", "Email", "Phone"] as const;
+
 
 function BrandMark() {
   return (
@@ -48,7 +48,9 @@ export function Footer() {
           <div className="lg:col-span-3">
             <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">Contact</p>
             <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
-              {CONTACT_PLACEHOLDERS.map((item) => <li key={item}>{item} <span className="text-xs text-muted-foreground/60">coming soon</span></li>)}
+              <li>LinkedIn <span className="text-xs text-muted-foreground/60">coming soon</span></li>
+              <li><a href="mailto:gavin@wxmangavin.com" className="focus-ring rounded-sm transition-colors hover:text-foreground">gavin@wxmangavin.com</a></li>
+              <li>Phone <span className="text-xs text-muted-foreground/60">coming soon</span></li>
             </ul>
           </div>
         </div>
