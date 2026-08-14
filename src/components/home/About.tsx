@@ -1,6 +1,6 @@
 import { Quote } from "lucide-react";
 import { SectionReveal } from "./SectionReveal";
-import portrait from "@/assets/gavin-portrait.png.asset.json";
+import portrait from "@/assets/gavin-portrait.jpg";
 
 const STORY = [
   "As a kid, I was always taking things apart.",
