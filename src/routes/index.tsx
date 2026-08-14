@@ -15,7 +15,7 @@ import { Footer } from "@/components/home/Footer";
 
 const title = "Lumena: AI Implementation Ownership for Mid-Market Leaders";
 const description =
-  "We help companies turn AI from experimentation into measurable operating results. Fractional AI implementation leadership with $0 vendor incentive.";
+  "I help companies turn AI from experimentation into measurable operating results. Fractional AI implementation leadership with $0 vendor incentive.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
