@@ -10,7 +10,7 @@ const LINKS = [
   { label: "Contact", href: "#contact" },
 ] as const;
 
-const CONTACT_PLACEHOLDERS = ["LinkedIn", "Email", "Phone"] as const;
+
 
 function BrandMark() {
   return (
