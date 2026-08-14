@@ -1,6 +1,6 @@
 import { Quote } from "lucide-react";
 import { SectionReveal } from "./SectionReveal";
-import portrait from "@/assets/gavin-portrait.png.asset.json";
+import portrait from "@/assets/gavin-portrait.jpg";
 
 const STORY = [
   "As a kid, I was always taking things apart.",
@@ -33,7 +33,7 @@ export function About() {
             </h2>
             <figure className="mt-10 max-w-sm overflow-hidden rounded-xl border border-border shadow-xl">
               <img
-                src={portrait.url}
+                src={portrait}
                 alt="Portrait of Gavin Zingsheim, AI strategy advisor"
                 width={800}
                 height={800}
