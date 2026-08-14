@@ -33,7 +33,7 @@ export function About() {
             </h2>
             <figure className="mt-10 max-w-sm overflow-hidden rounded-xl border border-border shadow-xl">
               <img
-                src={portrait.url}
+                src={portrait}
                 alt="Portrait of Gavin Zingsheim, AI strategy advisor"
                 width={800}
                 height={800}
