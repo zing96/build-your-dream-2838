@@ -49,7 +49,7 @@ export function Footer() {
             <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">Contact</p>
             <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
               <li>LinkedIn <span className="text-xs text-muted-foreground/60">coming soon</span></li>
-              <li><a href="mailto:gavin@wxmangavin.com" className="focus-ring rounded-sm transition-colors hover:text-foreground">gavin@wxmangavin.com</a></li>
+              <li><a href="#contact" onClick={(event) => { event.preventDefault(); window.location.href = "mailto:" + String.fromCharCode(103,97,118,105,110,46,122,105,110,103,115,104,101,105,109,64,103,109,97,105,108,46,99,111,109); }} className="focus-ring rounded-sm transition-colors hover:text-foreground">Email</a></li>
               <li>Phone <span className="text-xs text-muted-foreground/60">coming soon</span></li>
             </ul>
           </div>
